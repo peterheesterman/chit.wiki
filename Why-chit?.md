@@ -1,0 +1,1 @@
+I started chit so that i didn't have to leave the terminal as often to get good information about rust crates.
